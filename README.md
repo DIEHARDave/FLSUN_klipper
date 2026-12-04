@@ -5,9 +5,11 @@
   </picture>
 </p>
 
-# FLSUN_klipper
+# DeltaKit Klipper (deltakit-klipper)
 
-> **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater).** Install FLSUN_Updater once, then turn on `flsun_klipper` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. It needs `flsun_moonraker`: turn both on at the same time and FLSUN_Updater installs Moonraker first. The manual steps under [Install](#install) still work.
+*Formerly FLSUN_klipper. Part of DeltaKit, the plugin family for the FLSun T1 and T1 Pro. Folder, plugin and macro names on the printer are unchanged.*
+
+> **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/deltakit-updater).** Install FLSUN_Updater once, then turn on `flsun_klipper` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. It needs `flsun_moonraker`: turn both on at the same time and FLSUN_Updater installs Moonraker first. The manual steps under [Install](#install) still work.
 
 > **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
 
@@ -49,18 +51,18 @@ FLSun changed about 900 lines of Klipper and added a closed-source library. Thes
 ## Requirements
 
 - A T1 Pro with FLSun's firmware 1.0.0.6 (FLSun's Klipper reports `1.0.1.5`; the mainboard reports `v0.10.0-439-gdfa5afdf`).
-- [FLSUN_moonraker](https://github.com/DIEHARDave/FLSUN_moonraker). Upstream Klipper's Python packages need Python 3.10 or newer and a working compiler, and FLSun's image has neither; FLSUN_moonraker installs both.
+- [FLSUN_moonraker](https://github.com/DIEHARDave/deltakit-moonraker). Upstream Klipper's Python packages need Python 3.10 or newer and a working compiler, and FLSun's image has neither; FLSUN_moonraker installs both.
 - About 300 MB free.
 
 ## Install
 
-With [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater): set `flsun_klipper: yes` in `flsun_plugins.cfg`, or run `ENABLE_PLUGIN NAME=flsun_klipper`.
+With [FLSUN_Updater](https://github.com/DIEHARDave/deltakit-updater): set `flsun_klipper: yes` in `flsun_plugins.cfg`, or run `ENABLE_PLUGIN NAME=flsun_klipper`.
 
 By hand, with the printer idle, SSH in as `pi` and run:
 
 ```sh
 cd ~
-git clone https://github.com/DIEHARDave/FLSUN_klipper.git
+git clone https://github.com/DIEHARDave/deltakit-klipper.git FLSUN_klipper
 ~/FLSUN_klipper/install.sh
 ```
 

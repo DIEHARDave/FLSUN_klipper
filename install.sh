@@ -52,7 +52,7 @@ PY=""
 for v in 3.13 3.12 3.11 3.10; do
     if command -v "python$v" > /dev/null; then PY="$(command -v "python$v")"; break; fi
 done
-[ -n "$PY" ] || die "Python 3.10 or newer not found. Install FLSUN_moonraker first (https://github.com/DIEHARDave/FLSUN_moonraker); it adds Python 3.13 and the compiler."
+[ -n "$PY" ] || die "Python 3.10 or newer not found. Install FLSUN_moonraker first (https://github.com/DIEHARDave/deltakit-moonraker); it adds Python 3.13 and the compiler."
 echo 'int main(void){return 0;}' > /tmp/flsun_klipper_cc.c
 gcc -o /tmp/flsun_klipper_cc /tmp/flsun_klipper_cc.c 2> /dev/null \
     || die "the C compiler doesn't work. Install FLSUN_moonraker first; it puts the compiler back."

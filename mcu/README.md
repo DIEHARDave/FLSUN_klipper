@@ -40,7 +40,7 @@ on the T1 Pro: the restart for `adxl.cfg`, the firmware version, `PROBE_ACCURACY
 and `MEASURING_RESONANCES`.
 
 **Tested on a real regular T1** by a T1 owner on 2026-11-16
-([FLSUN_Updater#1](https://github.com/DIEHARDave/FLSUN_Updater/issues/1)):
+([FLSUN_Updater#1](https://github.com/DIEHARDave/deltakit-updater/issues/1)):
 starting from FLSun's `v1.0.6.3-18-g9d78b20`, `mcu_update.py` recognized the
 board, ran the backup and the no-bootloader install, and went through the rest
 of the checks (`PROBE_ACCURACY`, `MEASURING_RESONANCES`). The printer runs the
@@ -91,7 +91,7 @@ protection is off on the regular T1, so an ST-Link can write the backup back).
 
 ## What you need (T1 Pro procedure below)
 
-- A T1 Pro running upstream Klipper through [FLSUN_klipper](../README.md), which needs [FLSUN_moonraker](https://github.com/DIEHARDave/FLSUN_moonraker). `sudo ~/FLSUN_klipper/scripts/switch_klipper.sh status` should say `Set up: upstream Klipper`. For a regular T1, use [the no-bootloader procedure above](#the-regular-t1-no-bootloader).
+- A T1 Pro running upstream Klipper through [FLSUN_klipper](../README.md), which needs [FLSUN_moonraker](https://github.com/DIEHARDave/deltakit-moonraker). `sudo ~/FLSUN_klipper/scripts/switch_klipper.sh status` should say `Set up: upstream Klipper`. For a regular T1, use [the no-bootloader procedure above](#the-regular-t1-no-bootloader).
 - A **FAT32 microSD card in the mainboard's own slot**. That's not the slot on the printer's Linux board: the mainboard can't see that one. The card used here is 64 GB. MKS bootloaders can be picky about large cards, so if the flash isn't picked up, try one of 32 GB or less.
 - SSH access as `root`, or as `pi` with `sudo`, and access to the printer's power switch.
 - About 30 minutes. The printer can't print during the update.
