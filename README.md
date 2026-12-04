@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/deltakit-klipper-logo-dark.png">
+    <img src="docs/logo/deltakit-klipper-logo.png" alt="DeltaKit Klipper logo: a delta printer with a klipper badge" width="520">
+  </picture>
+</p>
+
 # FLSUN_klipper
 
 > **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater).** Install FLSUN_Updater once, then turn on `flsun_klipper` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. It needs `flsun_moonraker`: turn both on at the same time and FLSUN_Updater installs Moonraker first. The manual steps under [Install](#install) still work.
